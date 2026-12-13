@@ -1,5 +1,7 @@
 # Contributing
 
+[English](./CONTRIBUTING.md)
+
 ## プルリクエスト
 
 - プルリクエストは `dev` ブランチに対して作成してください。例外は、`dev` から `release` へのリリース用プルリクエストのみです。
