@@ -1,5 +1,7 @@
 # Contributing
 
+[日本語](./CONTRIBUTING.JA.md)
+
 ## Pull requests
 
 - Open pull requests against `dev`. The only exception is a release pull
